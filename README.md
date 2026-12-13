@@ -4,6 +4,8 @@
 
 - **Ad Soyad:** Emre Gökdere
 - **Öğrenci No:** 26360859087
+- **Proje Konusu:** 3. Proje - Bilgisayar Mimarisi ve Bit Düzeyinde İşlemler
+(Bit Maskeleme Paneli)
 
 ## Proje Konusu
 
